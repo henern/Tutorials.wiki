@@ -1,5 +1,6 @@
-Who might be interested in this?
---------------------------------
+## How to debug your iOS framework or library, without the source code of the app?
+
+### Who might be interested in this?
 1. you works on a framework or library, which is not open source. so need to deliver the binary to the customer.</br>
    作为独立第三方库的作者，你并不开源代码，所以需要以二进制形式发布库。
 2. the customer reports a tough bug to you, which may be a crash, a leak, or something wrong, but cannot be repro-ed in your demo code.</br>
@@ -7,12 +8,10 @@ Who might be interested in this?
 3. let's debug your code, which is linked into the app, without the access to the code of your customer.</br>
    这种情况下，你可以考虑在你客户的app上调试库的代码，而无需他app的任何代码。
 
-Platform:
----------
+### Platform:
 iOS only
 
-How?
-----
+### How?
 1. make a DEBUG build of the framework.</br>
    编译一个DEBUG版的库。
 2. let your customer link the DEBUG build into its app, and send you the IPA and dSYM.</br>
